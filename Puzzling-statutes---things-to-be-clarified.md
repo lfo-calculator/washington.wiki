@@ -1,0 +1,2 @@
+- [14.16.040](https://app.leg.wa.gov/RCW/default.aspx?cite=14.16.040) is a chargeable offense, for which the penalty is specified in [14.16.060](https://app.leg.wa.gov/RCW/default.aspx?cite=14.16.060) -- but is not classified as either a misdemeanor, gross misdemeanor, or felony. Does this mean [9A.20.021](https://app.leg.wa.gov/RCW/default.aspx?cite=9A.20.021) does not apply?
+- [9.04.090](https://app.leg.wa.gov/rcw/default.aspx?cite=9.04.090) is listed as a simple misdemeanor but appears in the spreadsheet as a gross misdemeanor
